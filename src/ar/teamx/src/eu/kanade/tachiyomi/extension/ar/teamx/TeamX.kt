@@ -203,7 +203,7 @@ abstract class TeamX : KeiSource() {
                 name = "$chpNumText : $chpTitle"
 
                 val epNum = getNumberFromEpsString(chpNumText)
-                chapter_number = when {
+                chapterNumber = when {
                     (epNum.isNotEmpty()) -> epNum.toFloat()
                     else -> 1F
                 }
